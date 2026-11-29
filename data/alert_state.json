@@ -31,9 +31,9 @@
       "price": 514.0
     },
     "KUL-DPS": {
-      "date": "2026-11-21",
-      "departure_date": "2026-11-28",
-      "price": 274.0
+      "date": "2026-11-29",
+      "departure_date": "2026-12-06",
+      "price": 278.0
     },
     "KUL-KNO": {
       "date": "2026-09-08",
@@ -41,14 +41,14 @@
       "price": 139.0
     },
     "KUL-LBJ": {
-      "date": "2026-11-22",
-      "departure_date": "2026-12-01",
-      "price": 364.0
+      "date": "2026-11-29",
+      "departure_date": "2026-12-08",
+      "price": 375.0
     },
     "KUL-LOP": {
-      "date": "2026-11-22",
-      "departure_date": "2026-11-27",
-      "price": 423.0
+      "date": "2026-11-29",
+      "departure_date": "2026-11-30",
+      "price": 433.0
     },
     "KUL-MDC": {
       "date": "2026-11-13",
