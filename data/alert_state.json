@@ -11,9 +11,9 @@
       "price": 350.0
     },
     "KUL-BTH": {
-      "date": "2026-10-05",
-      "departure_date": "2026-10-12",
-      "price": 236.0
+      "date": "2026-12-01",
+      "departure_date": "2026-12-29",
+      "price": 195.0
     },
     "KUL-BTJ": {
       "date": "2026-11-28",
@@ -41,9 +41,9 @@
       "price": 139.0
     },
     "KUL-LBJ": {
-      "date": "2026-11-29",
-      "departure_date": "2026-12-08",
-      "price": 375.0
+      "date": "2026-12-01",
+      "departure_date": "2026-12-29",
+      "price": 350.0
     },
     "KUL-LOP": {
       "date": "2026-11-29",
@@ -71,9 +71,9 @@
       "price": 153.0
     },
     "KUL-PNK": {
-      "date": "2026-09-26",
-      "departure_date": "2026-10-05",
-      "price": 237.0
+      "date": "2026-12-01",
+      "departure_date": "2026-12-31",
+      "price": 195.0
     },
     "KUL-SOQ": {
       "date": "2026-09-30",
@@ -81,9 +81,9 @@
       "price": 1306.0
     },
     "KUL-SRG": {
-      "date": "2026-11-21",
-      "departure_date": "2026-12-02",
-      "price": 317.0
+      "date": "2026-12-01",
+      "departure_date": "2026-12-31",
+      "price": 297.0
     },
     "KUL-SUB": {
       "date": "2026-11-20",
@@ -91,9 +91,9 @@
       "price": 242.0
     },
     "KUL-TKG": {
-      "date": "2026-09-20",
-      "departure_date": "2026-09-29",
-      "price": 426.0
+      "date": "2026-12-01",
+      "departure_date": "2026-12-05",
+      "price": 332.0
     },
     "KUL-UPG": {
       "date": "2026-09-12",
