@@ -70,6 +70,11 @@
       "departure_date": "2026-09-05",
       "price": 153.0
     },
+    "KUL-PLM": {
+      "date": "2026-12-13",
+      "departure_date": "2026-12-18",
+      "price": 245.0
+    },
     "KUL-PNK": {
       "date": "2026-12-08",
       "departure_date": "2026-12-31",
