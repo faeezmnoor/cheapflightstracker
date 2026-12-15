@@ -1,10 +1,11 @@
 <!-- layer: knowledge · status: living (by decision) · verified: 2026-11-11 · budget: 120 lines -->
 # Workflow — cheapflightstracker
 
-Tier: minimal. The generic contract (stages, roles, review, gates, model tiers) is the house standard; this file declares only what is specific here.
+Profile: minimal. The generic contract (stages, roles, review, gates, model tiers) is Mandate's, stated in one page in `.mandate/RULES.md`; this file declares only what is specific here.
 
 ## Cast
 - Specialists (.claude/agents/): digest-auditor — investigates a delivered digest from recorded data; release-qa — independent QA review of a change before it ships
+- specialists: [digest-auditor, release-qa]
 - Skill (.claude/skills/): verify-release — runs the unit tests, the dry run and the replay audit
 
 ## Project facts shared agents read

@@ -1,6 +1,6 @@
 # STATE — cheapflightstracker
 <!-- layer: state · status: living · budget: 80 lines -->
-verified: 2026-11-20 at 448e95a by gh run list (daily run 2026-11-19 08:32 UTC success; liveness watchdog 2026-11-19 14:54 UTC success; CI on pull request 8 pass), python3 -m unittest (129 tests, OK), the 1.7.0 lint at 0 FAIL, 0 WARN
+verified: 2026-12-15 at 859017706 by python3 -m unittest discover -s tests OK and the Mandate 0.2.0 lint at 0 FAIL, on the pull request that moved this repository to Mandate 0.2.0
 
 ## Now
 - Standard 1.7.0 re-applied 2026-11-20 (pull request 8, 448e95a): lint bundle and declared version; no line-length or chain-length rows, so nothing changes on 2026-12-14.

@@ -1,5 +1,5 @@
 # AGENTS.md — cheapflightstracker
-<!-- standard: 1.7.0 · tier: minimal · ui: no · db: no · verified: 2026-11-20 · audit: last 2026-11-11 · next 2027-05-11 -->
+<!-- mandate: 0.2.0 · profile: minimal · ui: no · db: no · verified: 2026-11-20 · audit: last 2026-11-11 · next 2027-05-11 -->
 
 ## 1. What this is
 - A daily job scrapes KL→Indonesia fares, decides which are unusually cheap, and emails a digest to its owner.
@@ -15,10 +15,10 @@
 - Dry run: `python run.py --provider mock --dry-run`
 - Full verification (the gate for "done"): `python3 -m unittest discover -s tests`, plus the replay audit when the detector, statistics, baselines or emailer change.
 
-## 3. Read first, in this order (nothing else unless a brief cites it)
+## 3. Read first, in this order (nothing else unless a brief or section 7 cites it)
 1. STATE.md — what is done, next, blocked
 2. docs/lessons.md — every incident, the rule it produced, and where the rule lives
-3. The current slice's docs/slices/<id>/brief.md
+3. The open pull request's description: the intake items, gates and decisions of the current work
 
 ## 4. Boundaries
 - Never: push to the default branch, read `.env*` or other secrets, force-push, reset --hard, rm -rf.
@@ -49,10 +49,11 @@
 14. Far-horizon blocks are anchored to the day the store was scanned (`scan_anchor()`), never to the digest date; a weekly scan read daily drifts off its own dates and the section silently vanishes. (lesson L-18)
 
 ## 7. How work is done here
-- Tier: minimal.
+- Profile: minimal. How work runs: the deliver skill, "At the Minimal profile" (without the plugin, `.mandate/RULES.md` section 2).
+- Mandate's rules in one page: `.mandate/RULES.md`, of the same version as the lint. Read it before your first piece of work unless Mandate's plugin is loaded in your tool.
 - Merge only through a pull request whose CI passed on that exact commit; pull requests target the default branch, `claude/cheapflightstracker`.
 - Done means: `python3 -m unittest discover -s tests` exits 0 at the final commit (plus `python scripts/replay_audit.py --all` when the detector, statistics, baselines or emailer change), and STATE.md is updated.
-- Lint: `bun .standard/standard-check.mjs .` must exit 0 (CI job `standard-check`).
+- Lint: `bun .mandate/mandate-check.mjs .` must exit 0 (CI job `standard-check`).
 
 ## 8. Repo map
 | Path | What it does |

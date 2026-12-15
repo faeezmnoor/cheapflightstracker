@@ -62,7 +62,7 @@ jobs:
       - name: Replay the most recent run past the auditor
         run: python scripts/replay_audit.py --strict
 
-  # Structure and budget lint of the house standard (vendored under .standard/).
+  # Structure and budget lint of Mandate (vendored under .mandate/).
   standard-check:
     name: standard-check
     runs-on: ubuntu-latest
@@ -70,6 +70,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0  # the lint reads the verified commit (T2)
+          fetch-depth: 0  # the lint reads the verified commit (rule ST2)
       - uses: oven-sh/setup-bun@v2
-      - run: bun .standard/standard-check.mjs .
+      - run: bun .mandate/mandate-check.mjs .
